@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maison Vérité — Couture Collection</title>
+  <meta name="description" content="Maison Vérité — Explore the Couture Collection. Autumn/Winter 2024. Where truth meets elegance." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header class="nav" id="navbar">
+    <div class="nav__logo">
+      <span class="nav__logo-text">MAISON VÉRITÉ</span>
+    </div>
+    <nav class="nav__links" id="nav-links">
+      <a href="#collections" class="nav__link">Collections</a>
+      <a href="#couture" class="nav__link">Couture</a>
+      <a href="#atelier" class="nav__link">The Atelier</a>
+      <a href="#journal" class="nav__link">Journal</a>
+      <a href="#account" class="nav__link">My Account</a>
+    </nav>
+    <div class="nav__icons">
+      <button class="nav__icon-btn" id="search-btn" aria-label="Search">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      </button>
+      <button class="nav__icon-btn" aria-label="Wishlist">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+      </button>
+      <button class="nav__icon-btn nav__cart-btn" aria-label="Cart">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <span class="nav__cart-badge">1</span>
+      </button>
+      <button class="nav__hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <img src="imgs/portfolio_maison.jpeg" alt="Maison Vérité Couture — A model in an exquisite black and gold gown" class="hero__img" id="hero-img" />
+      <div class="hero__overlay"></div>
+    </div>
+    <div class="hero__content" id="hero-content">
+      <p class="hero__eyebrow">Autumn / Winter 2024</p>
+      <h1 class="hero__title">MAISON VÉRITÉ</h1>
+      <p class="hero__subtitle">Explore the Couture Collection</p>
+      <a href="#collections" class="hero__cta" id="hero-cta">
+        Discover the Look <span class="hero__cta-arrow">›</span>
+      </a>
+    </div>
+    <div class="hero__scroll-indicator">
+      <span class="hero__scroll-line"></span>
+      <span class="hero__scroll-text">SCROLL</span>
+    </div>
+  </section>
+
+  <!-- ===== MARQUEE TICKER ===== -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker__track">
+      <span>Autumn / Winter 2024</span>
+      <span class="ticker__dot">✦</span>
+      <span>Haute Couture</span>
+      <span class="ticker__dot">✦</span>
+      <span>Paris</span>
+      <span class="ticker__dot">✦</span>
+      <span>The Atelier</span>
+      <span class="ticker__dot">✦</span>
+      <span>New Collection</span>
+      <span class="ticker__dot">✦</span>
+      <span>Autumn / Winter 2024</span>
+      <span class="ticker__dot">✦</span>
+      <span>Haute Couture</span>
+      <span class="ticker__dot">✦</span>
+      <span>Paris</span>
+      <span class="ticker__dot">✦</span>
+      <span>The Atelier</span>
+      <span class="ticker__dot">✦</span>
+      <span>New Collection</span>
+      <span class="ticker__dot">✦</span>
+    </div>
+  </div>
+
+  <!-- ===== INTRO SECTION ===== -->
+  <section class="intro" id="collections">
+    <div class="intro__inner">
+      <div class="intro__label">The House</div>
+      <h2 class="intro__heading">Where Truth <em>Meets</em> Elegance</h2>
+      <p class="intro__body">
+        Maison Vérité is a couture house defined by the pursuit of authentic beauty. 
+        Each piece is a meditation — hand-crafted in our Parisian atelier by artisans 
+        who understand that true luxury is felt, not worn.
+      </p>
+      <a href="#couture" class="btn btn--outline">Explore Collections</a>
+    </div>
+    <div class="intro__deco">
+      <div class="intro__deco-line"></div>
+      <p class="intro__deco-quote">"La beauté naît de la vérité."</p>
+    </div>
+  </section>
+
+  <!-- ===== COLLECTIONS GRID ===== -->
+  <section class="collections" id="couture">
+    <div class="collections__header">
+      <span class="section-label">Current Season</span>
+      <h2 class="collections__title">The Couture Edit</h2>
+    </div>
+    <div class="collections__grid">
+      <article class="card card--tall" id="card-1">
+        <div class="card__img-wrap">
+          <img src="imgs/photo 1.avif" alt="Noir Impérial — Evening Wear" class="card__img" />
+        </div>
+        <div class="card__info">
+          <span class="card__category">Evening Wear</span>
+          <h3 class="card__name">Noir Impérial</h3>
+          <span class="card__price">Upon Request</span>
+        </div>
+      </article>
+      <article class="card" id="card-2">
+        <div class="card__img-wrap">
+          <img src="imgs/photo 2.avif" alt="Lumière Éternelle — Bridal" class="card__img" />
+        </div>
+        <div class="card__info">
+          <span class="card__category">Bridal</span>
+          <h3 class="card__name">Lumière Éternelle</h3>
+          <span class="card__price">Upon Request</span>
+        </div>
+      </article>
+      <article class="card" id="card-3">
+        <div class="card__img-wrap">
+          <img src="imgs/photo 3.jpg" alt="Sable Doré — Resort" class="card__img" />
+        </div>
+        <div class="card__info">
+          <span class="card__category">Resort</span>
+          <h3 class="card__name">Sable Doré</h3>
+          <span class="card__price">Upon Request</span>
+        </div>
+      </article>
+      <article class="card card--wide" id="card-4">
+        <div class="card__img-wrap">
+          <img src="imgs/photo 4.png" alt="Velours Minuit — Gala" class="card__img" />
+        </div>
+        <div class="card__info">
+          <span class="card__category">Gala</span>
+          <h3 class="card__name">Velours Minuit</h3>
+          <span class="card__price">Upon Request</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== ATELIER FEATURE ===== -->
+  <section class="atelier" id="atelier">
+    <div class="atelier__image-side">
+      <div class="atelier__img-frame">
+        <img src="imgs/portfolio_maison.jpeg" alt="Maison Vérité craftsmanship" class="atelier__img" />
+        <div class="atelier__img-caption">Autumn / Winter 2024 — Couture Campaign</div>
+      </div>
+    </div>
+    <div class="atelier__content">
+      <span class="section-label">The Atelier</span>
+      <h2 class="atelier__title">Crafted by Hand.<br/><em>Born of Passion.</em></h2>
+      <p class="atelier__body">
+        Our atelier in the 8th arrondissement of Paris has been a sanctuary of 
+        couture since its founding. Every seam, every embellishment, every 
+        feather-trimmed hem is the work of master petites mains who carry 
+        the traditions of French haute couture into the modern age.
+      </p>
+      <ul class="atelier__stats">
+        <li class="atelier__stat">
+          <span class="atelier__stat-num">200+</span>
+          <span class="atelier__stat-label">Hours per Gown</span>
+        </li>
+        <li class="atelier__stat">
+          <span class="atelier__stat-num">48</span>
+          <span class="atelier__stat-label">Master Artisans</span>
+        </li>
+        <li class="atelier__stat">
+          <span class="atelier__stat-num">1994</span>
+          <span class="atelier__stat-label">Est. Paris</span>
+        </li>
+      </ul>
+      <a href="#" class="btn btn--gold">Visit the Atelier</a>
+    </div>
+  </section>
+
+  <!-- ===== JOURNAL ===== -->
+  <section class="journal" id="journal">
+    <div class="journal__header">
+      <span class="section-label">The Journal</span>
+      <h2 class="journal__title">Notes from the House</h2>
+      <a href="#" class="journal__see-all">View All</a>
+    </div>
+    <div class="journal__grid">
+      <article class="journal-card" id="jcard-1">
+        <div class="journal-card__img">
+          <img src="imgs/photo 5.jpg" alt="A Season of Shadows — AW24" class="journal-card__photo" />
+        </div>
+        <div class="journal-card__body">
+          <span class="journal-card__tag">Behind the Scenes</span>
+          <h3 class="journal-card__title">A Season of Shadows: The Making of AW24</h3>
+          <p class="journal-card__excerpt">How darkness became the muse for our most ambitious collection yet.</p>
+          <a href="#" class="journal-card__link">Read More →</a>
+        </div>
+      </article>
+      <article class="journal-card" id="jcard-2">
+        <div class="journal-card__img">
+          <img src="imgs/portfolio_maison.jpeg" alt="Craftsmanship — Maison Vérité Atelier" class="journal-card__photo" />
+        </div>
+        <div class="journal-card__body">
+          <span class="journal-card__tag">Craftsmanship</span>
+          <h3 class="journal-card__title">The Art of the Feather: A Centuries-Old Tradition</h3>
+          <p class="journal-card__excerpt">Inside the plumassier workshops that supply our maison with the rarest plumes.</p>
+          <a href="#" class="journal-card__link">Read More →</a>
+        </div>
+      </article>
+      <article class="journal-card" id="jcard-3">
+        <div class="journal-card__img">
+          <img src="imgs/photo 4.png" alt="Vérité in Venice — Culture" class="journal-card__photo" />
+        </div>
+        <div class="journal-card__body">
+          <span class="journal-card__tag">Culture</span>
+          <h3 class="journal-card__title">Vérité in Venice: A Night at the Biennale</h3>
+          <p class="journal-card__excerpt">Our creative director reflects on art, beauty, and belonging at La Serenissima.</p>
+          <a href="#" class="journal-card__link">Read More →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== NEWSLETTER ===== -->
+  <section class="newsletter">
+    <div class="newsletter__inner">
+      <span class="section-label">Stay Close</span>
+      <h2 class="newsletter__title">Enter the Circle</h2>
+      <p class="newsletter__subtitle">Receive invitations to private previews, editorial dispatches, and the stories behind the season.</p>
+      <form class="newsletter__form" id="newsletter-form" onsubmit="handleSubscribe(event)">
+        <input type="email" id="email-input" class="newsletter__input" placeholder="Your email address" required />
+        <button type="submit" class="newsletter__btn">Subscribe</button>
+      </form>
+      <p class="newsletter__note">Discretion assured. Unsubscribe at any time.</p>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <span class="footer__logo">MAISON VÉRITÉ</span>
+        <p class="footer__tagline">Truth in Couture Since 1994</p>
+      </div>
+      <div class="footer__cols">
+        <div class="footer__col">
+          <h4 class="footer__col-title">Collections</h4>
+          <ul class="footer__list">
+            <li><a href="#">Evening Wear</a></li>
+            <li><a href="#">Bridal</a></li>
+            <li><a href="#">Resort</a></li>
+            <li><a href="#">Archive</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4 class="footer__col-title">The House</h4>
+          <ul class="footer__list">
+            <li><a href="#">Our Story</a></li>
+            <li><a href="#">The Atelier</a></li>
+            <li><a href="#">Sustainability</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4 class="footer__col-title">Client Services</h4>
+          <ul class="footer__list">
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Bespoke Orders</a></li>
+            <li><a href="#">Alterations</a></li>
+            <li><a href="#">Press</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p class="footer__copy">&copy; 2024 Maison Vérité. All rights reserved.</p>
+      <div class="footer__social">
+        <a href="#" aria-label="Instagram" class="footer__social-link">Instagram</a>
+        <a href="#" aria-label="Pinterest" class="footer__social-link">Pinterest</a>
+        <a href="#" aria-label="LinkedIn" class="footer__social-link">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
